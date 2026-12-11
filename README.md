@@ -45,6 +45,7 @@ Atuo na **Genialsoft** desenvolvendo sistemas web para o setor de saúde. Como o
 - Angular em mais profundidade
 - Arquitetura de software e modelagem de domínio
 - Inglês técnico
+- Desenvolvimento assistido por IA e orquestração de agentes
 
 ## 📌 Projetos pessoais públicos
 
