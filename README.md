@@ -50,6 +50,7 @@ Atuo na **Genialsoft** desenvolvendo sistemas web para o setor de saúde. Como o
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| [**generic-orchestrator**](https://github.com/victor-ss13/generic-orchestrator) | CLI que coordena o Claude Code e o Antigravity em duas pistas paralelas, com um pipeline Planner → Developer → Reviewer → Tester em worktrees isoladas. Não faz commit nem push, e tem limites de chamadas e de tier | TypeScript · Node.js · Git worktrees · Vitest |
 | [**everroof**](https://github.com/victor-ss13/everroof) | Site institucional para uma empresa de telhados | Next.js · TypeScript · SCSS |
 | [**estacionamento-sampaio**](https://github.com/victor-ss13/estacionamento-sampaio) | Sistema de estacionamento (Bootcamp XP Inc. / DIO) | C# · .NET |
 | [**sistema-de-hotel**](https://github.com/victor-ss13/sistema-de-hotel) | Sistema de hospedagem aplicando POO | C# · .NET |
